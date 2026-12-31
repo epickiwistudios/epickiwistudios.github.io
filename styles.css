@@ -91,6 +91,14 @@ h1 {
   gap: 1rem;
 }
 
+#delete-account {
+  grid-column: 1 / -1;
+}
+
+#delete-account p + p {
+  margin-top: 1rem;
+}
+
 .info-grid div {
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border);
